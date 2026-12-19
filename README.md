@@ -23,7 +23,7 @@ Example `.env` configuration for a LAN or WAN/reverse-proxy deployment:
 
 ```dotenv
 BLUEBUBBLES_MODE=readonly
-BLUEBUBBLES_URL=http://bluebubbles.lan:1234
+BLUEBUBBLES_URL=http://bluebubbles.example:1234
 BLUEBUBBLES_PASSWORD=replace-me
 BLUEBUBBLES_HEADERS_JSON={"CF-Access-Client-Id":"replace-me","CF-Access-Client-Secret":"replace-me"}
 MCP_AUTH_TOKEN=replace-me

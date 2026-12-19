@@ -27,11 +27,11 @@ func TestLoadConfigDefaultsToReadonly(t *testing.T) {
 
 func TestLoadConfigHeadersJSONAndAllowedOrigin(t *testing.T) {
 	t.Setenv("BLUEBUBBLES_MODE", "readonly")
-	t.Setenv("BLUEBUBBLES_URL", "http://bluebubbles.lan:1234")
+	t.Setenv("BLUEBUBBLES_URL", "http://bluebubbles.example:1234")
 	t.Setenv("BLUEBUBBLES_PASSWORD", "password")
 	t.Setenv("MCP_AUTH_TOKEN", "token")
 	t.Setenv("BLUEBUBBLES_HEADERS_JSON", `{"CF-Access-Client-Id":"id","CF-Access-Client-Secret":"secret"}`)
-	t.Setenv("MCP_ALLOWED_HOSTS", "mcp.lan:8080,mcp.example.test")
+	t.Setenv("MCP_ALLOWED_HOSTS", "mcp.example:8080,mcp.example.test")
 	t.Setenv("MCP_ALLOWED_ORIGINS", "https://mcp.example.test")
 	cfg, err := loadConfig()
 	if err != nil {
